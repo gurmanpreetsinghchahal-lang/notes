@@ -1,0 +1,6 @@
+{
+  "name": "SapphireIQ Notes",
+  "description": "A distraction-free, modern Markdown notes workspace with live preview, smart formatting, tags, search, and local-first persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
